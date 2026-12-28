@@ -1,0 +1,3 @@
+[submodule "external/pcie-lz4-specs"]
+	path = external/pcie-lz4-specs
+	url = https://github.com/cohen-meron/pcie-lz4-specs.git
