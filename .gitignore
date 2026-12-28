@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.swp
+*.bak
+
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.d
